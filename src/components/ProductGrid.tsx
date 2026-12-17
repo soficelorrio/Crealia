@@ -7,14 +7,14 @@ import { PRODUCTS } from '../data/products';
 import { Product } from '../types';
 
 export default function ProductGrid() {
-  const [activeTab, setActiveTab] = useState<'all' | 'necklace' | 'bracelet' | 'men'>('all');
+  const [activeTab, setActiveTab] = useState<'all' | 'necklace' | 'bracelet'>('all');
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
 
   useEffect(() => {
     const handleSetTab = (e: CustomEvent<string>) => {
-      if (e.detail === 'men' || e.detail === 'necklace' || e.detail === 'bracelet' || e.detail === 'all') {
-        setActiveTab(e.detail as any);
+      if (e.detail === 'necklace' || e.detail === 'bracelet' || e.detail === 'all') {
+        setActiveTab(e.detail as 'all' | 'necklace' | 'bracelet');
       }
     };
     window.addEventListener('set-category-tab', handleSetTab as EventListener);
@@ -41,8 +41,6 @@ export default function ProductGrid() {
     const matchesTab =
       activeTab === 'all'
         ? true
-        : activeTab === 'men'
-        ? product.forMen === true
         : product.category === activeTab;
 
     if (!matchesTab) return false;
@@ -131,40 +129,18 @@ export default function ProductGrid() {
                 )}
                 Pulseras
               </button>
-              <button
-                onClick={() => setActiveTab('men')}
-                className={`relative px-5 py-2 rounded-full text-xs font-medium tracking-wider uppercase transition-colors duration-300 whitespace-nowrap cursor-pointer ${
-                  activeTab === 'men' ? 'text-blanco-roto' : 'text-dark-soft/75 hover:text-taupe'
-                }`}
-              >
-                {activeTab === 'men' && (
-                  <motion.div
-                    layoutId="active-pill"
-                    className="absolute inset-0 bg-taupe rounded-full -z-10"
-                    transition={{ type: 'spring', stiffness: 300, damping: 30 }}
-                  />
-                )}
-                Hombres
-              </button>
             </div>
           </div>
 
           {/* POPULAR SEARCH QUICK TAGS */}
           <div className="flex flex-wrap items-center justify-center gap-2 text-xs text-dark-soft/75">
             <span className="font-medium text-taupe-dark mr-1">Búsquedas populares:</span>
-            {['Mystery', 'Ocean', 'Choker', 'Summer', 'Demi', 'Eclipse', 'Venom', 'Lunna'].map((tag) => (
+            {['Ocean', 'Choker', 'Summer', 'Demi', 'Eclipse', 'Venom', 'Lunna'].map((tag) => (
               <button
                 key={tag}
-                onClick={() => {
-                  if (tag === 'Hombres') {
-                    setActiveTab('men');
-                    updateSearch('');
-                  } else {
-                    updateSearch(tag);
-                  }
-                }}
+                onClick={() => updateSearch(tag)}
                 className={`px-3 py-1 rounded-full border text-xs transition-all cursor-pointer font-medium ${
-                  searchQuery.toLowerCase() === tag.toLowerCase() || (tag === 'Hombres' && activeTab === 'men')
+                  searchQuery.toLowerCase() === tag.toLowerCase()
                     ? 'bg-taupe text-blanco-roto border-taupe shadow-sm'
                     : 'bg-blanco-roto/80 border-gris-perla/50 hover:border-taupe/50 hover:text-taupe-dark text-dark-soft/80'
                 }`}

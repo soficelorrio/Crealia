@@ -28,8 +28,6 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
     setTimeout(() => setAdded(false), 1500);
   };
 
-  const isMystery = product.id === 'pulsera-mystery' || product.id === 'collar-mystery';
-
   return (
     <motion.div
       initial={{ opacity: 0, y: 15 }}
@@ -37,14 +35,10 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.4, ease: 'easeOut' }}
       onClick={() => onSelect(product)}
-      className={`group relative flex ${
-        isMystery
-          ? 'col-span-1 sm:col-span-2 lg:col-span-2 flex-col sm:flex-row bg-gradient-to-br from-[#FFFDF9] via-blanco-roto to-[#FAF5EB] border-2 border-amber-400/60 shadow-xl shadow-amber-900/10 ring-1 ring-amber-400/30'
-          : 'flex-col bg-blanco-roto border border-gris-perla/20 hover:shadow-xl hover:shadow-taupe/5'
-      } rounded-2xl overflow-hidden transition-all duration-300 cursor-pointer`}
+      className="group relative flex flex-col bg-blanco-roto border border-gris-perla/20 hover:shadow-xl hover:shadow-taupe/5 rounded-2xl overflow-hidden transition-all duration-300 cursor-pointer"
     >
       {/* PRODUCT IMAGE CONTAINER */}
-      <div className={`relative ${isMystery ? 'w-full sm:w-1/2 aspect-square flex-shrink-0' : 'w-full aspect-square'} overflow-hidden bg-[#FAF8F5] flex items-center justify-center p-3`}>
+      <div className="relative w-full aspect-square overflow-hidden bg-[#FAF8F5] flex items-center justify-center p-3">
         {product.image && !imgError ? (
           <img
             src={product.image}
@@ -74,18 +68,10 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
           </div>
         )}
         
-        {/* CATEGORY TAG OR MYSTERY BADGE */}
-        {isMystery ? (
-          <span className="absolute top-4 left-4 bg-amber-500 text-white font-bold px-3 py-1 rounded-full text-[10px] tracking-wider uppercase shadow-md flex items-center gap-1.5 animate-pulse z-10 border border-white/30">
-            <Sparkles size={11} className="fill-current" />
-            ¡Edición Sorpresa!
-          </span>
-        ) : (
-          <span className="absolute top-4 left-4 bg-crema/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-[10px] font-medium tracking-wider uppercase text-taupe-dark border border-blanco-roto/50">
-            {product.category === 'necklace' ? 'Collar' : 'Pulsera'}
-            {product.forMen && <span className="text-taupe font-semibold ml-1">· Hombre</span>}
-          </span>
-        )}
+        {/* CATEGORY TAG */}
+        <span className="absolute top-4 left-4 bg-crema/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-[10px] font-medium tracking-wider uppercase text-taupe-dark border border-blanco-roto/50">
+          {product.category === 'necklace' ? 'Collar' : 'Pulsera'}
+        </span>
 
         {/* OUT OF STOCK OR UPCOMING BADGE */}
         {product.outOfStock ? (
@@ -114,16 +100,11 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
       </div>
 
       {/* CONTENT */}
-      <div className={`flex-1 ${isMystery ? 'p-5 sm:p-7' : 'p-5'} flex flex-col justify-between`}>
+      <div className="flex-1 p-5 flex flex-col justify-between">
         <div>
           <div className="flex items-start justify-between gap-2 mb-1.5">
             <div>
-              {isMystery && (
-                <span className="inline-block text-[10px] uppercase font-bold tracking-widest text-amber-800 bg-amber-100/90 px-2.5 py-0.5 rounded-full mb-1.5 border border-amber-300">
-                  ✨ Nuevo Ingreso Destacado
-                </span>
-              )}
-              <h3 className={`font-serif ${isMystery ? 'text-xl sm:text-2xl text-taupe-dark font-semibold' : 'text-lg text-taupe-dark font-medium'} group-hover:text-taupe transition-colors duration-300`}>
+              <h3 className="font-serif text-lg text-taupe-dark font-medium group-hover:text-taupe transition-colors duration-300">
                 {product.name}
               </h3>
             </div>
@@ -133,7 +114,7 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
               </span>
             )}
           </div>
-          <p className={`font-sans ${isMystery ? 'text-xs sm:text-sm text-dark-soft/90 mb-3' : 'text-xs sm:text-sm text-dark-soft/85 mb-4'} leading-relaxed min-h-[40px]`}>
+          <p className="font-sans text-xs sm:text-sm text-dark-soft/85 mb-4 leading-relaxed min-h-[40px]">
             {product.description}
           </p>
 
@@ -157,10 +138,10 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
         </div>
 
         {/* FOOTER CONTROLS */}
-        <div className={`pt-3 border-t ${isMystery ? 'border-amber-200/60' : 'border-gris-perla/10'} flex items-center justify-between`}>
+        <div className="pt-3 border-t border-gris-perla/10 flex items-center justify-between">
           <div className="flex flex-col">
             <span className="text-[10px] tracking-widest text-dark-soft/55 uppercase font-sans">Precio</span>
-            <span className={`font-sans ${isMystery ? 'text-base sm:text-lg font-bold text-amber-900' : 'text-xs font-semibold text-taupe'} uppercase tracking-wider`}>
+            <span className="font-sans text-xs font-semibold text-taupe uppercase tracking-wider">
               {product.pricePlaceholder}
             </span>
           </div>
@@ -177,9 +158,7 @@ export default function ProductCard({ product, onSelect }: ProductCardProps) {
             ) : (
               <button
                 onClick={handleAddToCart}
-                className={`inline-flex items-center gap-1.5 ${
-                  isMystery ? 'px-4 sm:px-5 py-2.5 bg-amber-600 hover:bg-amber-700 text-white shadow-md shadow-amber-900/10' : 'px-3.5 py-2 bg-taupe hover:bg-taupe-dark text-blanco-roto shadow-sm'
-                } rounded-full text-xs font-medium tracking-wider uppercase transition-all duration-300 cursor-pointer`}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-taupe hover:bg-taupe-dark text-blanco-roto shadow-sm rounded-full text-xs font-medium tracking-wider uppercase transition-all duration-300 cursor-pointer"
                 title="Agregar al carrito"
               >
                 {added ? <Check size={15} /> : <ShoppingBag size={15} />}

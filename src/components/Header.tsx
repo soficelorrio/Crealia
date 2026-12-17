@@ -231,12 +231,6 @@ export default function Header() {
                   >
                     Pulseras
                   </button>
-                  <button
-                    onClick={() => scrollToSection('coleccion', 'men')}
-                    className="text-sm font-sans text-dark-soft hover:text-taupe-dark font-medium py-2 px-4 w-full text-center hover:bg-crema/60 rounded-xl transition-colors cursor-pointer"
-                  >
-                    Hombres
-                  </button>
                 </div>
               )}
             </div>

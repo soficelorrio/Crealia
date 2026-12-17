@@ -15,24 +15,6 @@ export const BRAND_CONFIG = {
 
 export const PRODUCTS: Product[] = [
   {
-    id: 'pulsera-mystery',
-    name: 'Mystery Bracelet',
-    category: 'bracelet',
-    description: 'Edición especial sorpresa. Una pulsera seleccionada exclusivamente para vos de nuestra colección de joyas. Dejate sorprender por un diseño único y lleno de magia.',
-    pricePlaceholder: '$10.000',
-    image: '/images/mystery_bracelet.jpg',
-    dimensions: '18 cm'
-  },
-  {
-    id: 'collar-mystery',
-    name: 'Mystery Necklace',
-    category: 'necklace',
-    description: 'Edición especial sorpresa. Un collar seleccionado exclusivamente para vos de nuestra colección de joyas. Dejate sorprender por un diseño único y lleno de magia.',
-    pricePlaceholder: '$17.000',
-    image: '/images/mystery_necklace.jpg',
-    dimensions: '42 cm'
-  },
-  {
     id: 'choker-cosmo',
     name: 'Choker Cosmo Gold',
     category: 'necklace',
@@ -88,16 +70,6 @@ export const PRODUCTS: Product[] = [
     dimensions: '130 cm'
   },
   {
-    id: 'choker-venom',
-    name: 'Choker Venom',
-    category: 'necklace',
-    description: 'Choker de estilo audaz y contemporáneo con carácter marcado y presencia distinguida.',
-    pricePlaceholder: '$15.000',
-    image: '',
-    details: ['Acero inoxidable', 'Diseño audaz y moderno', 'Terminación de alta calidad', 'Largo adaptable de 130 cm'],
-    dimensions: '130 cm'
-  },
-  {
     id: 'choker-night',
     name: 'Choker Night',
     category: 'necklace',
@@ -106,17 +78,6 @@ export const PRODUCTS: Product[] = [
     image: '/images/choker_night.jpg',
     imagePosition: 'object-bottom',
     details: ['Acero inoxidable', 'Inspiración nocturna y moderna', 'Largo de 130 cm para múltiples amarres', 'Brillo sutil'],
-    dimensions: '130 cm'
-  },
-  {
-    id: 'choker-proximo-lanzamiento',
-    name: 'Choker (Próximo Lanzamiento)',
-    category: 'necklace',
-    description: 'Nuevo modelo de choker en desarrollo. Próximo lanzamiento exclusivo de la nueva colección de Crealia.',
-    pricePlaceholder: '$15.000',
-    image: '',
-    isUpcoming: true,
-    details: ['Acero inoxidable', 'Próximo lanzamiento exclusivo', 'Largo de 130 cm', 'Diseño vanguardista'],
     dimensions: '130 cm'
   },
   {
@@ -202,17 +163,6 @@ export const PRODUCTS: Product[] = [
     image: '/images/collar_heart.jpg',
     details: ['Dije de corazón romántico', 'Terminación pulida de alto brillo', 'Diseño delicado e ideal para regalar'],
     dimensions: '38 cm'
-  },
-  {
-    id: 'collar-cruzia',
-    name: 'Collar Cruzia',
-    category: 'necklace',
-    forMen: true,
-    description: 'Collar largo con dije de cruz estilizada, atemporal y elegante.',
-    pricePlaceholder: '$18.000',
-    image: '/images/collar_cruiza.jpg',
-    details: ['Largo especial de presencia', 'Terminación pulida brillante', 'Diseño sobrio y distinguido'],
-    dimensions: '62 cm'
   },
   {
     id: 'collar-volt',
