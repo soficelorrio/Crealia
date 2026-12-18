@@ -81,6 +81,50 @@ export const PRODUCTS: Product[] = [
     dimensions: '130 cm'
   },
   {
+    id: 'choker-muse',
+    name: 'Choker Muse',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije de doble corazón martillado en tono dorado cálido y terminaciones metálicas a juego.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_muse.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable dorado', 'Dije de doble corazón con textura martillada', 'Cordón negro de 130 cm para múltiples amarres', 'Terminación con cuentas doradas'],
+    dimensions: '130 cm'
+  },
+  {
+    id: 'choker-aloha-gold',
+    name: 'Choker Aloha Gold',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije de estrella de mar en relieve dorado, con inspiración costera y un brillo cálido.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_aloha_platado.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable dorado', 'Dije de estrella de mar con detalle espiral en relieve', 'Cordón negro de 130 cm adaptable', 'Terminación con cuentas doradas'],
+    dimensions: '130 cm'
+  },
+  {
+    id: 'choker-aloha-silver',
+    name: 'Choker Aloha Silver',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije de estrella de mar plateada en relieve, fresco y luminoso para cualquier temporada.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_aloha_plateada.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable plateado', 'Dije de estrella de mar con detalle espiral en relieve', 'Cordón negro de 130 cm adaptable', 'Terminación con cuentas plateadas'],
+    dimensions: '130 cm'
+  },
+  {
+    id: 'choker-kira',
+    name: 'Choker Kira',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije geométrico triangular calado en tono plateado, minimalista y con impronta moderna.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_kira.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable plateado', 'Dije geométrico de líneas caladas', 'Cordón negro de 130 cm para múltiples amarres', 'Terminación con cuentas plateadas'],
+    dimensions: '130 cm'
+  },
+  {
     id: 'pulsera-ocean',
     name: 'Pulsera Ocean',
     category: 'bracelet',

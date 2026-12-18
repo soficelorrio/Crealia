@@ -18,17 +18,21 @@ import ProductDetailModal from './ProductDetailModal';
 
 // Curated list of all-time community top favorites
 const FEATURED_ITEMS_CONFIG = [
-  { id: 'collar-nara', tag: '1º Más Pedido', badgeColor: 'bg-amber-100 text-amber-900 border-amber-300' },
+  { id: 'choker-muse', tag: 'Nuevo Ingreso', badgeColor: 'bg-amber-100 text-amber-900 border-amber-300' },
+  { id: 'choker-aloha-gold', tag: 'Nuevo Choker', badgeColor: 'bg-amber-100 text-amber-900 border-amber-300' },
+  { id: 'choker-kira', tag: 'Destacado', badgeColor: 'bg-stone-200 text-stone-900 border-stone-300' },
+  { id: 'collar-demi', tag: 'Favorito del Mes', badgeColor: 'bg-rose-100 text-rose-900 border-rose-300' },
+  { id: 'choker-aloha-silver', tag: 'Nuevo Ingreso', badgeColor: 'bg-cyan-100 text-cyan-900 border-cyan-300' },
+  { id: 'collar-summer', tag: 'Brillo Solar', badgeColor: 'bg-amber-100 text-amber-900 border-amber-300' },
+  { id: 'collar-eclipse', tag: 'Top Trending', badgeColor: 'bg-indigo-100 text-indigo-900 border-indigo-300' },
   { id: 'choker-cosmo', tag: 'Choker Estrella', badgeColor: 'bg-emerald-100 text-emerald-900 border-emerald-300' },
-  { id: 'collar-volans', tag: 'Favorito del Mes', badgeColor: 'bg-rose-100 text-rose-900 border-rose-300' },
-  { id: 'choker-desire', tag: 'Top Elegancia', badgeColor: 'bg-indigo-100 text-indigo-900 border-indigo-300' },
-  { id: 'collar-lunna', tag: 'Top Trending', badgeColor: 'bg-purple-100 text-purple-900 border-purple-300' },
-  { id: 'choker-night', tag: 'Nuevo Favorito', badgeColor: 'bg-cyan-100 text-cyan-900 border-cyan-300' },
-  { id: 'collar-alaska', tag: 'El Infaltable', badgeColor: 'bg-stone-200 text-stone-900 border-stone-300' },
-  { id: 'choker-sunshine', tag: 'Brillo Radiante', badgeColor: 'bg-amber-100 text-amber-900 border-amber-300' },
+  { id: 'collar-nara', tag: 'Más Pedido', badgeColor: 'bg-amber-100 text-amber-900 border-amber-300' },
+  { id: 'collar-volans', tag: 'El Infaltable', badgeColor: 'bg-rose-100 text-rose-900 border-rose-300' },
+  { id: 'choker-night', tag: 'Top Elegancia', badgeColor: 'bg-purple-100 text-purple-900 border-purple-300' },
+  { id: 'collar-lunna', tag: 'Favorito', badgeColor: 'bg-cyan-100 text-cyan-900 border-cyan-300' },
 ];
 
-const AUTOPLAY_INTERVAL = 5500; // 5.5 seconds per page
+const AUTOPLAY_INTERVAL = 4500; // 4.5 seconds per page
 
 export default function FeaturedNecklaces() {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
