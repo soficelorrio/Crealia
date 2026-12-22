@@ -5,9 +5,9 @@ import { Product } from '../types';
 export const BRAND_CONFIG = {
   name: 'CREALIA',
   instagram: 'crealia___', // Tu usuario de Instagram (ej. @crealia___)
-  whatsappNumber: '5491161917678', // Tu número de WhatsApp con código de país sin el "+" para el link de wa.me
-  whatsappDisplay: '+54 9 11 6191-7678', // Formato estético para mostrar al usuario
-  email: 'hola@crealiajoyas.com', // Tu correo electrónico de contacto
+  whatsappNumber: '5491124962721', // Tu número de WhatsApp con código de país sin el "+" para el link de wa.me
+  whatsappDisplay: '+54 9 11 2496-2721', // Formato estético para mostrar al usuario
+  email: 'crealia25@gmail.com', // Tu correo electrónico de contacto
   defaultMessage: '¡Hola! Estoy visitando la web y me gustaría hacer una consulta.',
   productInquiryMessage: (productName: string) => 
     `¡Hola! Estoy interesada en la joya "${productName}" y me gustaría consultar su disponibilidad y precio.`
