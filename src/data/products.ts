@@ -81,6 +81,17 @@ export const PRODUCTS: Product[] = [
     dimensions: '130 cm'
   },
   {
+    id: 'choker-night-gold',
+    name: 'Choker Night Gold',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije geométrico de rombos concéntricos texturados en tono dorado cálido y terminaciones a juego.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_night_gold.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable dorado', 'Dije geométrico de rombos concéntricos martillados', 'Cordón negro de 130 cm para múltiples amarres', 'Terminación con cuentas doradas'],
+    dimensions: '130 cm'
+  },
+  {
     id: 'choker-muse',
     name: 'Choker Muse',
     category: 'necklace',
@@ -122,6 +133,28 @@ export const PRODUCTS: Product[] = [
     image: '/images/choker_kira.jpg',
     imagePosition: 'object-bottom',
     details: ['Acero inoxidable plateado', 'Dije geométrico de líneas caladas', 'Cordón negro de 130 cm para múltiples amarres', 'Terminación con cuentas plateadas'],
+    dimensions: '130 cm'
+  },
+  {
+    id: 'choker-elite',
+    name: 'Choker Elite',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije plateado de forma orgánica irregular y textura martillada, minimalista y sofisticado.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_elite.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable plateado', 'Dije orgánico irregular con textura martillada', 'Cordón negro de 130 cm para múltiples amarres', 'Terminación con cuentas plateadas'],
+    dimensions: '130 cm'
+  },
+  {
+    id: 'choker-solea',
+    name: 'Choker Solea',
+    category: 'necklace',
+    description: 'Choker de cordón negro con dije de sol orgánico dorado con centro calado, luminoso y lleno de presencia.',
+    pricePlaceholder: '$15.000',
+    image: '/images/choker_solea.jpg',
+    imagePosition: 'object-bottom',
+    details: ['Acero inoxidable dorado', 'Dije de sol orgánico con centro calado', 'Cordón negro de 130 cm para múltiples amarres', 'Terminación con cuentas doradas'],
     dimensions: '130 cm'
   },
   {
