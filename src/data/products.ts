@@ -20,7 +20,7 @@ export const PRODUCTS: Product[] = [
     category: 'necklace',
     description: 'Gargantilla tipo choker en versión dorada cálida, delicada y moderna, con un brillo sutil que enmarca el cuello con distinción.',
     pricePlaceholder: '$15.000',
-    image: '/images/choker_cosmo.jpg',
+    image: '/images/choker_cosmo_dorado.jpg',
     imagePosition: 'object-bottom',
     details: ['Acero inoxidable', 'Tono dorado cálido', 'Diseño estilo choker', 'Largo adaptable de 130 cm', 'Brillo inalterable y cómodo para uso diario'],
     dimensions: '130 cm'
@@ -53,7 +53,7 @@ export const PRODUCTS: Product[] = [
     category: 'necklace',
     description: 'Choker radiante en versión dorada cálida con detalles luminosos que capturan la luz con calidez y energía.',
     pricePlaceholder: '$15.000',
-    image: '/images/choker_sunshine.jpg',
+    image: '/images/choker_sunshine_dorado.jpg',
     imagePosition: 'object-bottom',
     details: ['Acero inoxidable', 'Tono dorado cálido y luminoso', 'Diseño sutil y versátil', 'Largo adaptable de 130 cm'],
     dimensions: '130 cm'
@@ -64,7 +64,7 @@ export const PRODUCTS: Product[] = [
     category: 'necklace',
     description: 'Choker plateado minimalista y luminoso, inspirado en los destellos del sol con acabado brillante.',
     pricePlaceholder: '$15.000',
-    image: '/images/choker_sunshine_silver.jpg',
+    image: '/images/choker_sunshine_plateado.jpg',
     imagePosition: 'object-bottom',
     details: ['Acero inoxidable', 'Acabado plateado brillante', 'Estilo minimalista atemporal', 'Largo adaptable de 130 cm'],
     dimensions: '130 cm'
